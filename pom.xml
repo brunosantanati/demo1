@@ -86,7 +86,7 @@
 				<configuration>
 					<exportDatatables>true</exportDatatables>
 					<activeRecipes>
-						<recipe>com.yourorg.UpgradeDependencyVersionExample</recipe>
+						<recipe>com.bruno.santana.UpgradeDependencyVersionExample</recipe>
 					</activeRecipes>
 				</configuration>
 			</plugin>
